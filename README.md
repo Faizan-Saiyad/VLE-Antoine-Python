@@ -21,5 +21,4 @@ Python models for vapor pressure and vapor-liquid equilibrium (VLE).
 Python, NumPy, SciPy, Matplotlib
 
 ## Plots
-![Vapor pressure](antoine_plot.png)
 ![T-x-y diagram](benzene_toluene_txy.png)
